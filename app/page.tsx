@@ -83,7 +83,7 @@ export default function Page() {
           <h2 id="example-title">Small changes.<br /><em>Different rush.</em></h2>
           <div className="example-copy">
             <p>Start with the same hour: 54 orders arrive, and each order takes 3 minutes to prepare at a station.</p>
-            <p>With 2 stations, the truck can serve 40 orders. Add a third, and capacity becomes 60—enough for the illustrative demand, with no overflow.</p>
+            <p>At 54 orders per hour, two stations leave 14 orders unserved. A third station clears the queue in this example and leaves capacity for six more orders.</p>
             <p className="fine-print">Illustrative sample, not an operating forecast.</p>
           </div>
         </div>
