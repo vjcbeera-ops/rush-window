@@ -87,10 +87,38 @@ export default function Page() {
             <p className="fine-print">Illustrative sample, not an operating forecast.</p>
           </div>
         </div>
-        <div className="comparison-strip" aria-label="Capacity comparison">
-          <div className="comparison-heading"><span>STATIONS</span><span>CAPACITY / HR</span><span>OVERFLOW</span></div>
-          <div className="comparison-row"><strong>02</strong><span>40 orders</span><span className="overflow-red">14 orders</span></div>
-          <div className="comparison-row"><strong>03</strong><span>60 orders</span><span>0 orders</span></div>
+        <div className="comparison-strip">
+          <table className="comparison-table">
+            <caption className="sr-only">Illustrative hourly capacity comparison by station count</caption>
+            <colgroup>
+              <col className="comparison-station-column" />
+              <col className="comparison-capacity-column" />
+              <col className="comparison-overflow-column" />
+              <col className="comparison-spare-column" />
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col">Stations</th>
+                <th scope="col">Capacity / hour</th>
+                <th scope="col">Overflow</th>
+                <th scope="col">Spare capacity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">02</th>
+                <td>40 orders</td>
+                <td className="overflow-red">14 orders</td>
+                <td className="spare-capacity"><strong>0</strong><span>orders/hour</span></td>
+              </tr>
+              <tr>
+                <th scope="row">03</th>
+                <td>60 orders</td>
+                <td>0 orders</td>
+                <td className="spare-capacity"><strong>6</strong><span>orders/hour</span></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
