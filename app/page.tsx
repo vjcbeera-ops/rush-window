@@ -129,6 +129,7 @@ export default function Page() {
           <div className="model-copy">
             <p>Rush Window is an interactive demo that makes a capacity question easier to see before a busy shift.</p>
             <p>Move the controls for customer demand, number of stations, and average service time. The model updates the hourly capacity and the orders that may overflow.</p>
+            <p>Hourly capacity = stations × 60 ÷ minutes per order. The model assumes each station works independently at the same average speed.</p>
             <p className="model-principle"><span>THE IDEA</span>Compare staffing and prep choices before the line forms.</p>
             <a className="text-cta" href={simulatorUrl} target="_blank" rel="noreferrer">Try the simulator <ArrowIcon /></a>
           </div>
