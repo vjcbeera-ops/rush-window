@@ -109,13 +109,13 @@ export default function Page() {
                 <th scope="row">02</th>
                 <td>40 orders</td>
                 <td className="overflow-red">14 orders</td>
-                <td className="spare-capacity"><strong>0</strong><span>orders/hour</span></td>
+                <td className="spare-capacity"><strong>0</strong>{' '}<span>orders/hour</span></td>
               </tr>
               <tr>
                 <th scope="row">03</th>
                 <td>60 orders</td>
                 <td>0 orders</td>
-                <td className="spare-capacity"><strong>6</strong><span>orders/hour</span></td>
+                <td className="spare-capacity"><strong>6</strong>{' '}<span>orders/hour</span></td>
               </tr>
             </tbody>
           </table>

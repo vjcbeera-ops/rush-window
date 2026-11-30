@@ -104,10 +104,10 @@ h1 em, h2 em { font-weight: 400; color: #829078; }
 .example-copy .fine-print { margin-top: 21px; color: #878b80; font-size: 10px; font-style: italic; }
 .comparison-strip { margin-top: 56px; border-top: 1px solid var(--line); }
 .comparison-table { width: 100%; border-collapse: collapse; table-layout: fixed; text-align: left; }
-.comparison-station-column { width: 14%; }
+.comparison-station-column { width: 16%; }
 .comparison-capacity-column { width: 27%; }
 .comparison-overflow-column { width: 25%; }
-.comparison-spare-column { width: 34%; }
+.comparison-spare-column { width: 32%; }
 .comparison-table thead { color: #73786d; }
 .comparison-table th, .comparison-table td { padding: 12px 10px; vertical-align: middle; }
 .comparison-table thead th { font-size: 8px; font-weight: 700; letter-spacing: .1em; line-height: 1.35; text-transform: uppercase; }
@@ -116,7 +116,7 @@ h1 em, h2 em { font-weight: 400; color: #829078; }
 .comparison-table tbody tr:last-child { background: #e8e9dc; }
 .comparison-table .overflow-red { color: #a64f36; }
 .spare-capacity { white-space: nowrap; }
-.spare-capacity strong { margin-right: 4px; font: 400 20px Georgia, serif; }
+.spare-capacity strong { font: 400 20px Georgia, serif; }
 .spare-capacity span { color: #62695e; font-size: 9px; }
 .overflow-red { color: #a64f36; }
 
@@ -186,7 +186,7 @@ h1 em, h2 em { font-weight: 400; color: #829078; }
   .example-copy { font-size: 13px; }
   .comparison-strip { margin-top: 34px; }
   .comparison-table th, .comparison-table td { padding: 11px 5px; }
-  .comparison-table thead th { font-size: 7px; letter-spacing: .07em; }
+  .comparison-table thead th { font-size: 8px; letter-spacing: .04em; }
   .comparison-table tbody th, .comparison-table tbody td { font-size: 11px; }
   .comparison-table tbody th { font-size: 20px; }
   .spare-capacity strong { font-size: 18px; }
