@@ -84,7 +84,7 @@ export default function Page() {
           <div className="example-copy">
             <p>Start with the same hour: 54 orders arrive, and each order takes 3 minutes to prepare at a station.</p>
             <p>At 54 orders per hour, two stations leave 14 orders unserved. A third station clears the queue in this example and leaves capacity for six more orders.</p>
-            <p className="fine-print">Illustrative sample, not an operating forecast.</p>
+            <p className="fine-print">This sample uses a fixed hourly order count. Real queues vary as orders arrive and service times change.</p>
           </div>
         </div>
         <div className="comparison-strip">
